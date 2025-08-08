@@ -1,0 +1,288 @@
+body {
+  border: 2px;
+  padding: 2px;
+  margin: 0;
+  font-family: sans-serif;
+  color: #333;
+  background-color: white;
+}
+
+header {
+  padding: 3px;
+  margin-left: 256px;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+  margin-right: 29%;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  margin-right: 15%;
+}
+
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 32px;
+  flex-wrap: wrap;
+  width: 72%;
+}
+
+.intro-text {
+  max-width: 652px;
+}
+
+.intro-text h1 {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.intro-text p {
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+.button {
+  background: #1136a5;
+  border: 1px solid #0f0f94;
+  border-radius: 6px;
+  box-shadow: rgba(0, 0, 0, 0.1) 1px 2px 4px;
+  box-sizing: border-box;
+  color: #FFFFFF;
+  cursor: pointer;
+  display: inline-block;
+  font-family: nunito, roboto, proxima-nova, "proxima nova", sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 16px;
+  min-height: 40px;
+  outline: 0;
+  padding: 12px 14px;
+  text-align: center;
+  text-rendering: geometricprecision;
+  text-transform: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: middle;
+}
+
+.button:hover,
+.button:active {
+  background-color: initial;
+  background-position: 0 0;
+  color: #091f7a;
+}
+
+.buttom:active {
+  opacity: 0.5;
+}
+
+.profile-pic img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  /* object-fit: cover; */
+}
+
+main {
+  padding: 32px;
+  margin-left: 240px;
+  margin-right: 240px;
+}
+/* .recent-posts{
+  background-color: rgb(132, 161, 195);
+  padding-left: 4px;
+  
+} */
+.recent-posts,
+.featured-works {
+  margin-top: 30px;
+  
+}
+
+.posts-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.post {
+  flex: 1;
+  min-width: 250px;
+  padding-left: 4px;
+ 
+}
+
+.post h3 {
+  margin-bottom: 8px;
+}
+
+.time{
+  font-size: 13.6px;
+  color: #777;
+  margin-bottom: 16px;
+}
+
+.featured-works .work {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.work img {
+  width: 150px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.work-info h3 {
+  margin: 0;
+}
+
+.tag {
+  background: #000;
+  color: #fff;
+  font-size: 12px;
+  padding: 3.2px 8px;
+  border-radius: 3px;
+  margin-left: 8px;
+}
+
+.category {
+  font-size: 13.6px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 32px 0;
+  background: white;
+  margin-top: 64px;
+  margin-left: 160px;
+}
+
+.social-icons a {
+  margin: 0 8px;
+  display: inline-block;
+}
+
+.social-icons img {
+  width: 24px;
+  height: 24px;
+}
+
+/* Tablet */
+ @media screen and (min-width:768px) and (max-width:1023px) {
+  header,
+  main,
+  footer {
+    margin-left: 80px;
+    margin-right: 80px;
+  }
+
+  .intro {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    justify-content: center;
+    margin-right: 0;
+    gap: 16px;
+  }
+
+  .nav-links a {
+    margin-right: 0;
+  }
+
+  .recent-posts,
+  .featured-works {
+    margin-top: 30px;
+  }
+
+  .posts-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+  }
+
+  .post {
+    flex: 1;
+    min-width: 250px;
+  }
+
+  .post h3 {
+    margin-bottom: 8px;
+  }
+
+  .time {
+    font-size: 13.6px;
+    color: #777;
+    margin-bottom: 16px;
+  }
+
+  .featured-works .work {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .work img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 768px) {
+  .intro-text h1 {
+    font-size: 28.8px;
+  }
+
+  .intro-text p {
+    font-size: 15.2px;
+  }
+
+  .profile-pic img {
+    width: 150px;
+    height: 150px;
+    margin-top: 16px;
+  }
+
+  .posts-grid {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .post {
+    width: 100%;
+  }
+
+  .featured-works .work {
+    flex-direction: column;
+  }
+
+  .work img {
+    width: 100%;
+    height: auto;
+  }
+
+  .button {
+    width: 100%;
+    text-align: center;
+  }
+}
